@@ -1,0 +1,12 @@
+[package]
+name = "definitions"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+quote = "1.0.33"
+syn = "2.0.39"
+venial = "0.6.1"
+
+[lib]
+proc-macro = true
